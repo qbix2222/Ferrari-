@@ -1,0 +1,9 @@
+.c-hotel-booking-widget-date-picker .react-datepicker__navigation--next, .c-hotel-booking-widget-date-picker .react-datepicker__navigation--previous {
+    top: 12px;
+}
+.react-datepicker__navigation-icon--next:before, .react-datepicker__navigation-icon--previous:before {
+    content: none;
+}
+.custom-mobile-header .c-header .c-header-wrapper .header-body {
+    z-index: 1;
+}

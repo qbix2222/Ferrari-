@@ -1,0 +1,25 @@
+@font-face {
+    font-family: 'Norwester-Onload';
+    src: url('../fonts/norwester.woff2') format('woff2'),
+    url('../fonts/norwester.woff') format('woff'),
+    url('../fonts/norwester.ttf') format('truetype');;
+  }
+
+@font-face {
+    font-family: 'Noto-Kufi-Arabic-Onload';
+    src: url('../fonts/notokufiarabic-regular-webfont.woff2') format('woff2'),
+    url('../fonts/notokufiarabic-regular-webfont.woff') format('woff'),
+    url('../fonts/notokufiarabic-regular-webfont.ttf') format('truetype');;
+  }  
+
+.enable-dhiram-symbol,
+.enable-dhiram-symbol * {
+  font-feature-settings: 'calt' 1 !important;
+  font-variant-ligatures: contextual !important;
+}
+
+.without-dhiram-symbol,
+.without-dhiram-symbol * {
+  font-feature-settings: 'calt' 0 !important;
+  font-variant-ligatures: no-contextual !important;
+}

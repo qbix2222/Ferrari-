@@ -1,0 +1,1 @@
+(this["webpackJsonp@yas/fwad"]=this["webpackJsonp@yas/fwad"]||[]).push([[230],{1630:function(a,e,s){"use strict";s.r(e);var t=s(0),n=s.n(t),r=s(54);e.default=function(a){var e=a.fields;return n.a.createElement(r.b,e)}}}]);
